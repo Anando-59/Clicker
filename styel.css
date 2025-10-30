@@ -1,0 +1,33 @@
+body {
+    background-color: black;
+    position: relative; 
+    min-height: 100vh;
+    overflow: hidden; 
+}
+
+
+.div {
+    position: absolute;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%; 
+    animation: ane 1s ease-out forwards; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white; 
+    font-size: 1.5rem;
+    font-weight: bold;
+    transform: translate(-50%, -50%);
+}
+
+@keyframes ane {
+    from {
+        opacity: 1;
+        scale: 0; 
+    }
+    to {
+        opacity: 0;
+        scale: 3;
+    }
+}
